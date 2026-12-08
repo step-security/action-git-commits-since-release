@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "dkhunt27/action-git-commits-since-release",
+    "synced_tag": "v0.0.8",
+    "synced_commit": "4ec354590b1e193cbdecdd3ac27248b14f731558",
+    "archived": false
+  },
+  "build": {
+    "package_manager": "npm@11.19.1",
+    "node_version": "24",
+    "script": "all"
+  }
+}
